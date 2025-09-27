@@ -1,0 +1,54 @@
+name: check_docs
+description: Digital Certificate Verification System
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP requests
+  http: ^1.2.0
+
+
+  # Secure storage
+  flutter_secure_storage: ^9.2.2
+
+  # File picker - updated version
+  file_picker: ^8.0.0+1
+
+  # QR Code generation and scanning
+  qr_flutter: ^4.1.0
+
+  # Permission handling
+  permission_handler: ^11.3.1
+
+  # Path provider for file system access
+  path_provider: ^2.1.4
+
+
+  # JSON handling
+  json_annotation: ^4.8.1
+
+  # PDF Viewer
+  syncfusion_flutter_pdfviewer: ^30.2.7
+
+  # Material design icons
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.2
+  json_serializable: ^6.7.1
+  build_runner: ^2.4.9
+
+flutter:
+  uses-material-design: true
+
